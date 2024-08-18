@@ -4,7 +4,7 @@ import math
 
 class MlFeatureStoreProcessor_97:
     def __init__(self):
-        self.threshold = 0.22215343996438064
+        self.threshold = 0.6856234141761436
 
     def optimize(self, input_tensor):
         # Apply normalization

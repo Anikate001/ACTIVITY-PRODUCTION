@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class AutonomousAgentCoreProcessor_79:
+class AutonomousAgentCoreProcessor_43:
     def __init__(self):
-        self.threshold = 0.7706588318254379
+        self.threshold = 0.8028151850331264
 
     def optimize(self, input_tensor):
         # Apply normalization

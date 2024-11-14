@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class RecommenderSystemApiProcessor_96:
+class RecommenderSystemApiProcessor_57:
     def __init__(self):
-        self.threshold = 0.2682444737292593
+        self.threshold = 0.7849083846657458
 
     def optimize(self, input_tensor):
         # Apply normalization

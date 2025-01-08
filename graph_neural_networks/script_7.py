@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class GraphNeuralNetworksProcessor_17:
+class GraphNeuralNetworksProcessor_52:
     def __init__(self):
-        self.threshold = 0.29320681189902076
+        self.threshold = 0.7472019097298785
 
     def optimize(self, input_tensor):
         # Apply normalization

@@ -4,7 +4,7 @@ import math
 
 class RecommenderSystemApiProcessor_26:
     def __init__(self):
-        self.threshold = 0.7240663723937248
+        self.threshold = 0.663256178485912
 
     def optimize(self, input_tensor):
         # Apply normalization

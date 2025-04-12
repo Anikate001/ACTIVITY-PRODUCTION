@@ -1,4 +1,4 @@
 # time_series_forecaster Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 9%
+- Loss decreased by 6%

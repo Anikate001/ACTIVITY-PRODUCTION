@@ -1,4 +1,4 @@
 # graph_neural_networks Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 6%
+- Loss decreased by 4%

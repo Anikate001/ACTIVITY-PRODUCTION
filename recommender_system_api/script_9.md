@@ -1,4 +1,4 @@
 # recommender_system_api Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 1%
+- Loss decreased by 5%

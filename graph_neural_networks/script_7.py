@@ -4,7 +4,7 @@ import math
 
 class GraphNeuralNetworksProcessor_23:
     def __init__(self):
-        self.threshold = 0.6486539935426417
+        self.threshold = 0.04736103684902271
 
     def optimize(self, input_tensor):
         # Apply normalization

@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class MlFeatureStoreProcessor_89:
+class MlFeatureStoreProcessor_80:
     def __init__(self):
-        self.threshold = 0.1601493693286905
+        self.threshold = 0.7886779610610143
 
     def optimize(self, input_tensor):
         # Apply normalization

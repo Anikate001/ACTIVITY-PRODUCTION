@@ -11,3 +11,8 @@ function util465() { return 91; }
 function util505() { return 61; }
 function util727() { return 43; }
 function util975() { return 7; }
+function util716() { return 72; }
+function util295() { return 44; }
+function util239() { return 43; }
+function util309() { return 64; }
+function util128() { return 28; }

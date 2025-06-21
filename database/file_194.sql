@@ -33,3 +33,5 @@ CREATE TABLE table_797 (id INT, value TEXT);
 CREATE TABLE table_145 (id INT, value TEXT);
 CREATE TABLE table_899 (id INT, value TEXT);
 CREATE TABLE table_453 (id INT, value TEXT);
+CREATE TABLE table_481 (id INT, value TEXT);
+CREATE TABLE table_871 (id INT, value TEXT);

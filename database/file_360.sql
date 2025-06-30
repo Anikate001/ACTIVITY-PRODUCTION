@@ -52,3 +52,4 @@ CREATE TABLE table_413 (id INT, value TEXT);
 CREATE TABLE table_419 (id INT, value TEXT);
 CREATE TABLE table_913 (id INT, value TEXT);
 CREATE TABLE table_827 (id INT, value TEXT);
+CREATE TABLE table_794 (id INT, value TEXT);

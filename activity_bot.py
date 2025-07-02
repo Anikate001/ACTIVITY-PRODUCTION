@@ -7,10 +7,10 @@ from pathlib import Path
 # ================= CONFIG ================= #
 REPO_PATH = Path(__file__).resolve().parent   # Automatically uses the folder where this script is
 GITHUB_URL = "git@github.com:Anikate001/ACTIVITY-PRODUCTION.git"
-DAYS_BACK = 3          # Start small for testing
-COMMITS_PER_DAY = (5, 10)
+DAYS_BACK = 90          # Start small for testing
+COMMITS_PER_DAY = (45, 50)
 BRANCH = "main"        # Change to "master" if needed
-DRY_RUN = True         # True = only test locally, False = push to GitHub
+DRY_RUN = False         # True = only test locally, False = push to GitHub
 # ========================================== #
 
 # File types by folder

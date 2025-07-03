@@ -24,3 +24,7 @@ CREATE TABLE table_644 (id INT, value TEXT);
 CREATE TABLE table_401 (id INT, value TEXT);
 CREATE TABLE table_434 (id INT, value TEXT);
 CREATE TABLE table_369 (id INT, value TEXT);
+CREATE TABLE table_387 (id INT, value TEXT);
+CREATE TABLE table_233 (id INT, value TEXT);
+CREATE TABLE table_381 (id INT, value TEXT);
+CREATE TABLE table_899 (id INT, value TEXT);

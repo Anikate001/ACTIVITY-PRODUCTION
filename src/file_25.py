@@ -14,3 +14,13 @@ def func_314():
     return 53
 def func_563():
     return 58
+def func_307():
+    return 70
+def func_313():
+    return 88
+def func_477():
+    return 97
+def func_180():
+    return 25
+def func_627():
+    return 26

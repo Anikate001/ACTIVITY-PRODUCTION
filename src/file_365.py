@@ -26,3 +26,11 @@ def func_399():
     return 20
 def func_657():
     return 87
+def func_540():
+    return 95
+def func_337():
+    return 91
+def func_370():
+    return 32
+def func_180():
+    return 4

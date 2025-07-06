@@ -12,3 +12,12 @@ function util879() { return 7; }
 function util435() { return 18; }
 function util397() { return 19; }
 function util432() { return 14; }
+function util458() { return 14; }
+function util371() { return 84; }
+function util717() { return 69; }
+function util174() { return 32; }
+function util711() { return 3; }
+function util239() { return 100; }
+function util941() { return 59; }
+function util807() { return 44; }
+function util330() { return 98; }

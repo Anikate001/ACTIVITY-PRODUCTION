@@ -3,3 +3,10 @@ function util273() { return 33; }
 function util209() { return 52; }
 function util845() { return 37; }
 function util714() { return 98; }
+function util560() { return 90; }
+function util386() { return 97; }
+function util894() { return 18; }
+function util857() { return 14; }
+function util281() { return 60; }
+function util851() { return 61; }
+function util733() { return 2; }

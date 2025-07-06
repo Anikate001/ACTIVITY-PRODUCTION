@@ -2,3 +2,21 @@ def func_156():
     return 15
 def func_201():
     return 90
+def func_421():
+    return 89
+def func_239():
+    return 94
+def func_178():
+    return 84
+def func_231():
+    return 64
+def func_172():
+    return 77
+def func_993():
+    return 94
+def func_528():
+    return 46
+def func_237():
+    return 79
+def func_162():
+    return 79

@@ -16,3 +16,15 @@ def func_496():
     return 3
 def func_630():
     return 38
+def func_857():
+    return 98
+def func_726():
+    return 73
+def func_437():
+    return 26
+def func_491():
+    return 47
+def func_538():
+    return 2
+def func_407():
+    return 55

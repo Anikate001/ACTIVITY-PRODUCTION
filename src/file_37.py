@@ -4,3 +4,23 @@ def func_682():
     return 86
 def func_403():
     return 96
+def func_474():
+    return 76
+def func_851():
+    return 62
+def func_716():
+    return 82
+def func_858():
+    return 61
+def func_261():
+    return 8
+def func_600():
+    return 32
+def func_282():
+    return 20
+def func_599():
+    return 82
+def func_221():
+    return 32
+def func_114():
+    return 8

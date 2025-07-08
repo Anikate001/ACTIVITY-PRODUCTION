@@ -24,3 +24,13 @@ def func_742():
     return 75
 def func_850():
     return 47
+def func_866():
+    return 49
+def func_115():
+    return 26
+def func_347():
+    return 51
+def func_633():
+    return 73
+def func_974():
+    return 13

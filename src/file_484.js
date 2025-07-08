@@ -11,3 +11,13 @@ function util911() { return 75; }
 function util620() { return 21; }
 function util791() { return 48; }
 function util653() { return 22; }
+function util128() { return 13; }
+function util616() { return 100; }
+function util586() { return 40; }
+function util468() { return 96; }
+function util302() { return 47; }
+function util179() { return 17; }
+function util505() { return 27; }
+function util264() { return 16; }
+function util204() { return 13; }
+function util888() { return 91; }

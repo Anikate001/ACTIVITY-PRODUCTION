@@ -4,3 +4,13 @@ def func_355():
     return 40
 def func_534():
     return 50
+def func_950():
+    return 69
+def func_888():
+    return 51
+def func_521():
+    return 2
+def func_708():
+    return 28
+def func_644():
+    return 33

@@ -8,3 +8,21 @@ def func_399():
     return 7
 def func_899():
     return 26
+def func_427():
+    return 63
+def func_471():
+    return 79
+def func_886():
+    return 38
+def func_957():
+    return 42
+def func_723():
+    return 43
+def func_865():
+    return 38
+def func_707():
+    return 21
+def func_791():
+    return 13
+def func_377():
+    return 36

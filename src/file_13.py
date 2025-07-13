@@ -46,3 +46,5 @@ def func_486():
     return 34
 def func_881():
     return 64
+def func_564():
+    return 3

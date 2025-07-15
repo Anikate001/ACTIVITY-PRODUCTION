@@ -24,3 +24,11 @@ def func_108():
     return 92
 def func_926():
     return 90
+def func_903():
+    return 68
+def func_481():
+    return 41
+def func_793():
+    return 3
+def func_294():
+    return 75

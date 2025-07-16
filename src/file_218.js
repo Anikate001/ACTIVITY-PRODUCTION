@@ -14,3 +14,10 @@ function util756() { return 28; }
 function util729() { return 25; }
 function util539() { return 50; }
 function util213() { return 11; }
+function util460() { return 23; }
+function util640() { return 14; }
+function util583() { return 31; }
+function util932() { return 73; }
+function util909() { return 55; }
+function util735() { return 86; }
+function util384() { return 72; }

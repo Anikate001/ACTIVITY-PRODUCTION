@@ -16,3 +16,11 @@ def func_261():
     return 60
 def func_521():
     return 19
+def func_779():
+    return 96
+def func_401():
+    return 68
+def func_754():
+    return 61
+def func_859():
+    return 36

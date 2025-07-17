@@ -14,3 +14,7 @@ def func_833():
     return 68
 def func_439():
     return 58
+def func_539():
+    return 52
+def func_942():
+    return 31

@@ -16,3 +16,5 @@ def func_909():
     return 25
 def func_325():
     return 66
+def func_859():
+    return 74

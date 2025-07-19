@@ -8,3 +8,11 @@ function util854() { return 35; }
 function util712() { return 62; }
 function util251() { return 36; }
 function util690() { return 27; }
+function util799() { return 72; }
+function util476() { return 52; }
+function util654() { return 71; }
+function util957() { return 44; }
+function util879() { return 12; }
+function util762() { return 6; }
+function util659() { return 93; }
+function util978() { return 20; }

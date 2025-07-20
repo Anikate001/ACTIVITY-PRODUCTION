@@ -1,0 +1,14 @@
+def func_508():
+    return 61
+def func_111():
+    return 44
+def func_664():
+    return 41
+def func_543():
+    return 12
+def func_434():
+    return 46
+def func_159():
+    return 35
+def func_902():
+    return 4

@@ -34,3 +34,19 @@ def func_664():
     return 65
 def func_559():
     return 36
+def func_584():
+    return 38
+def func_633():
+    return 14
+def func_143():
+    return 81
+def func_156():
+    return 1
+def func_793():
+    return 63
+def func_894():
+    return 40
+def func_468():
+    return 81
+def func_844():
+    return 28

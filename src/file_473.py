@@ -8,3 +8,23 @@ def func_683():
     return 13
 def func_314():
     return 37
+def func_313():
+    return 62
+def func_170():
+    return 83
+def func_403():
+    return 55
+def func_534():
+    return 64
+def func_897():
+    return 98
+def func_916():
+    return 58
+def func_519():
+    return 38
+def func_884():
+    return 1
+def func_762():
+    return 81
+def func_364():
+    return 1

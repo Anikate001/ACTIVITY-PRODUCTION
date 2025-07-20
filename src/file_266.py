@@ -14,3 +14,5 @@ def func_307():
     return 35
 def func_302():
     return 33
+def func_596():
+    return 46

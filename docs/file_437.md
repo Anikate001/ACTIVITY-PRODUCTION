@@ -22,3 +22,7 @@
 
 - Random thought
 - Todo item
+# Note 42
+
+- Random thought
+- Todo item

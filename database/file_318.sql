@@ -1,3 +1,13 @@
 CREATE TABLE table_958 (id INT, value TEXT);
 CREATE TABLE table_909 (id INT, value TEXT);
 CREATE TABLE table_343 (id INT, value TEXT);
+CREATE TABLE table_434 (id INT, value TEXT);
+CREATE TABLE table_776 (id INT, value TEXT);
+CREATE TABLE table_347 (id INT, value TEXT);
+CREATE TABLE table_367 (id INT, value TEXT);
+CREATE TABLE table_259 (id INT, value TEXT);
+CREATE TABLE table_100 (id INT, value TEXT);
+CREATE TABLE table_601 (id INT, value TEXT);
+CREATE TABLE table_748 (id INT, value TEXT);
+CREATE TABLE table_426 (id INT, value TEXT);
+CREATE TABLE table_371 (id INT, value TEXT);

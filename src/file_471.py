@@ -18,3 +18,5 @@ def func_945():
     return 100
 def func_950():
     return 5
+def func_272():
+    return 16

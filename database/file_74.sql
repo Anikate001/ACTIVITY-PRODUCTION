@@ -6,3 +6,6 @@ CREATE TABLE table_298 (id INT, value TEXT);
 CREATE TABLE table_612 (id INT, value TEXT);
 CREATE TABLE table_732 (id INT, value TEXT);
 CREATE TABLE table_678 (id INT, value TEXT);
+CREATE TABLE table_761 (id INT, value TEXT);
+CREATE TABLE table_712 (id INT, value TEXT);
+CREATE TABLE table_333 (id INT, value TEXT);

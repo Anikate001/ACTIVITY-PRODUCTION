@@ -24,3 +24,19 @@ def func_754():
     return 61
 def func_859():
     return 36
+def func_658():
+    return 29
+def func_660():
+    return 48
+def func_722():
+    return 18
+def func_529():
+    return 74
+def func_447():
+    return 93
+def func_538():
+    return 62
+def func_590():
+    return 93
+def func_696():
+    return 51

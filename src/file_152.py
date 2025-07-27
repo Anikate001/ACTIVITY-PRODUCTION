@@ -1,0 +1,20 @@
+def func_775():
+    return 95
+def func_645():
+    return 37
+def func_403():
+    return 51
+def func_384():
+    return 26
+def func_358():
+    return 2
+def func_393():
+    return 29
+def func_446():
+    return 36
+def func_788():
+    return 14
+def func_923():
+    return 35
+def func_441():
+    return 68

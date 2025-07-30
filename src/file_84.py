@@ -18,3 +18,19 @@ def func_582():
     return 66
 def func_909():
     return 1
+def func_429():
+    return 78
+def func_440():
+    return 15
+def func_304():
+    return 6
+def func_350():
+    return 79
+def func_399():
+    return 59
+def func_948():
+    return 1
+def func_196():
+    return 44
+def func_944():
+    return 79

@@ -2,3 +2,8 @@ function util691() { return 8; }
 function util499() { return 39; }
 function util534() { return 15; }
 function util217() { return 3; }
+function util376() { return 87; }
+function util438() { return 94; }
+function util250() { return 68; }
+function util744() { return 40; }
+function util524() { return 23; }

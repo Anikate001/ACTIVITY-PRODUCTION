@@ -12,3 +12,5 @@ def func_341():
     return 95
 def func_658():
     return 72
+def func_750():
+    return 50

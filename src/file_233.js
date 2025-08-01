@@ -2,3 +2,13 @@ function util786() { return 57; }
 function util858() { return 45; }
 function util158() { return 86; }
 function util658() { return 22; }
+function util344() { return 91; }
+function util348() { return 17; }
+function util306() { return 92; }
+function util756() { return 46; }
+function util849() { return 49; }
+function util441() { return 69; }
+function util347() { return 79; }
+function util945() { return 8; }
+function util433() { return 77; }
+function util764() { return 72; }

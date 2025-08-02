@@ -14,3 +14,9 @@ def func_222():
     return 74
 def func_315():
     return 36
+def func_230():
+    return 20
+def func_734():
+    return 63
+def func_791():
+    return 46

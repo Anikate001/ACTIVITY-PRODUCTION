@@ -5,3 +5,12 @@ function util220() { return 72; }
 function util950() { return 92; }
 function util387() { return 20; }
 function util485() { return 41; }
+function util381() { return 33; }
+function util753() { return 82; }
+function util714() { return 74; }
+function util238() { return 66; }
+function util585() { return 24; }
+function util307() { return 93; }
+function util416() { return 25; }
+function util653() { return 47; }
+function util667() { return 28; }

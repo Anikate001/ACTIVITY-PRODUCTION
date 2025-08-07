@@ -8,3 +8,13 @@ function util338() { return 40; }
 function util396() { return 69; }
 function util193() { return 74; }
 function util423() { return 29; }
+function util975() { return 26; }
+function util236() { return 98; }
+function util151() { return 10; }
+function util960() { return 48; }
+function util513() { return 14; }
+function util917() { return 99; }
+function util908() { return 98; }
+function util536() { return 99; }
+function util117() { return 95; }
+function util379() { return 70; }

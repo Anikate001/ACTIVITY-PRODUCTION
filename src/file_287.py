@@ -1,0 +1,12 @@
+def func_443():
+    return 37
+def func_653():
+    return 70
+def func_977():
+    return 98
+def func_745():
+    return 92
+def func_684():
+    return 38
+def func_887():
+    return 17

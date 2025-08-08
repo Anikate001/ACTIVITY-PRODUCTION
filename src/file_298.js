@@ -7,3 +7,13 @@ function util425() { return 45; }
 function util773() { return 64; }
 function util337() { return 54; }
 function util305() { return 33; }
+function util481() { return 73; }
+function util126() { return 71; }
+function util782() { return 12; }
+function util515() { return 70; }
+function util288() { return 85; }
+function util427() { return 82; }
+function util588() { return 32; }
+function util787() { return 57; }
+function util250() { return 67; }
+function util847() { return 27; }

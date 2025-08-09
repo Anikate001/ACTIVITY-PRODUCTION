@@ -4,3 +4,9 @@ def func_100():
     return 50
 def func_785():
     return 30
+def func_240():
+    return 70
+def func_102():
+    return 21
+def func_397():
+    return 67

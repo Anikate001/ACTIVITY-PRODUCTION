@@ -26,3 +26,19 @@ def func_412():
     return 19
 def func_132():
     return 49
+def func_967():
+    return 35
+def func_974():
+    return 37
+def func_705():
+    return 46
+def func_832():
+    return 38
+def func_109():
+    return 83
+def func_453():
+    return 21
+def func_389():
+    return 85
+def func_305():
+    return 19

@@ -4,3 +4,9 @@ function util207() { return 23; }
 function util506() { return 72; }
 function util621() { return 33; }
 function util320() { return 6; }
+function util286() { return 36; }
+function util840() { return 15; }
+function util765() { return 90; }
+function util240() { return 62; }
+function util426() { return 12; }
+function util374() { return 89; }

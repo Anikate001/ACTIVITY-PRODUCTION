@@ -18,3 +18,23 @@
 
 - Random thought
 - Todo item
+# Note 40
+
+- Random thought
+- Todo item
+# Note 8
+
+- Random thought
+- Todo item
+# Note 7
+
+- Random thought
+- Todo item
+# Note 52
+
+- Random thought
+- Todo item
+# Note 36
+
+- Random thought
+- Todo item

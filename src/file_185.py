@@ -8,3 +8,5 @@ def func_121():
     return 28
 def func_538():
     return 70
+def func_409():
+    return 15

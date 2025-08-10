@@ -30,3 +30,7 @@ def func_204():
     return 22
 def func_945():
     return 10
+def func_273():
+    return 91
+def func_542():
+    return 92

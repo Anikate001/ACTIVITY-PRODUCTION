@@ -10,3 +10,5 @@ def func_417():
     return 22
 def func_530():
     return 14
+def func_775():
+    return 91

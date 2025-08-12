@@ -1,0 +1,12 @@
+def func_806():
+    return 22
+def func_930():
+    return 45
+def func_966():
+    return 23
+def func_265():
+    return 30
+def func_843():
+    return 61
+def func_317():
+    return 2

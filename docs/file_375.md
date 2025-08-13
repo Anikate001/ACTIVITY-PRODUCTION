@@ -54,3 +54,31 @@
 
 - Random thought
 - Todo item
+# Note 8
+
+- Random thought
+- Todo item
+# Note 12
+
+- Random thought
+- Todo item
+# Note 15
+
+- Random thought
+- Todo item
+# Note 44
+
+- Random thought
+- Todo item
+# Note 35
+
+- Random thought
+- Todo item
+# Note 79
+
+- Random thought
+- Todo item
+# Note 9
+
+- Random thought
+- Todo item

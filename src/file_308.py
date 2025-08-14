@@ -1,2 +1,14 @@
 def func_280():
     return 40
+def func_338():
+    return 51
+def func_471():
+    return 18
+def func_710():
+    return 54
+def func_502():
+    return 16
+def func_555():
+    return 51
+def func_530():
+    return 44

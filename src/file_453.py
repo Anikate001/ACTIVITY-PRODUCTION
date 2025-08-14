@@ -40,3 +40,19 @@ def func_137():
     return 1
 def func_834():
     return 92
+def func_346():
+    return 80
+def func_258():
+    return 54
+def func_214():
+    return 17
+def func_882():
+    return 56
+def func_263():
+    return 9
+def func_255():
+    return 5
+def func_909():
+    return 16
+def func_374():
+    return 56

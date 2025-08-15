@@ -1,1 +1,9 @@
 function util729() { return 43; }
+function util607() { return 40; }
+function util766() { return 31; }
+function util347() { return 73; }
+function util873() { return 61; }
+function util950() { return 69; }
+function util387() { return 59; }
+function util105() { return 77; }
+function util277() { return 99; }

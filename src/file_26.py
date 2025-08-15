@@ -40,3 +40,19 @@ def func_428():
     return 66
 def func_703():
     return 50
+def func_179():
+    return 27
+def func_748():
+    return 2
+def func_360():
+    return 20
+def func_294():
+    return 62
+def func_985():
+    return 53
+def func_962():
+    return 75
+def func_503():
+    return 2
+def func_987():
+    return 36

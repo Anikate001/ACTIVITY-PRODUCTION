@@ -6,3 +6,23 @@ def func_308():
     return 14
 def func_317():
     return 86
+def func_622():
+    return 7
+def func_398():
+    return 90
+def func_818():
+    return 69
+def func_547():
+    return 42
+def func_222():
+    return 33
+def func_452():
+    return 24
+def func_530():
+    return 89
+def func_736():
+    return 64
+def func_682():
+    return 56
+def func_351():
+    return 13

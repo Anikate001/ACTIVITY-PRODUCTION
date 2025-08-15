@@ -48,3 +48,11 @@ def func_534():
     return 37
 def func_908():
     return 52
+def func_215():
+    return 66
+def func_810():
+    return 65
+def func_820():
+    return 80
+def func_268():
+    return 76

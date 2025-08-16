@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class GenAiSandboxProcessor_60:
+class GenAiSandboxProcessor_40:
     def __init__(self):
-        self.threshold = 0.01381280878829616
+        self.threshold = 0.6605758323529987
 
     def optimize(self, input_tensor):
         # Apply normalization

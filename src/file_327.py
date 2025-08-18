@@ -8,3 +8,19 @@ def func_920():
     return 39
 def func_207():
     return 4
+def func_738():
+    return 6
+def func_466():
+    return 59
+def func_359():
+    return 6
+def func_590():
+    return 20
+def func_365():
+    return 36
+def func_457():
+    return 20
+def func_886():
+    return 72
+def func_753():
+    return 77

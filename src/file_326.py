@@ -16,3 +16,23 @@ def func_293():
     return 100
 def func_114():
     return 65
+def func_399():
+    return 63
+def func_851():
+    return 80
+def func_649():
+    return 24
+def func_831():
+    return 13
+def func_175():
+    return 15
+def func_922():
+    return 80
+def func_153():
+    return 91
+def func_894():
+    return 60
+def func_156():
+    return 61
+def func_359():
+    return 64

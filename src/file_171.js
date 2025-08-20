@@ -20,3 +20,11 @@ function util675() { return 93; }
 function util122() { return 76; }
 function util653() { return 66; }
 function util671() { return 58; }
+function util531() { return 58; }
+function util389() { return 44; }
+function util838() { return 86; }
+function util741() { return 96; }
+function util108() { return 48; }
+function util424() { return 41; }
+function util392() { return 35; }
+function util870() { return 71; }

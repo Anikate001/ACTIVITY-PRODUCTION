@@ -1,0 +1,10 @@
+def func_805():
+    return 31
+def func_526():
+    return 74
+def func_478():
+    return 20
+def func_267():
+    return 32
+def func_279():
+    return 97

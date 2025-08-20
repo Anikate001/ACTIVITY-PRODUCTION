@@ -10,3 +10,13 @@ def func_127():
     return 75
 def func_444():
     return 91
+def func_871():
+    return 73
+def func_487():
+    return 13
+def func_212():
+    return 3
+def func_400():
+    return 50
+def func_395():
+    return 87

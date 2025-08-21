@@ -4,3 +4,7 @@ def func_871():
     return 55
 def func_932():
     return 62
+def func_265():
+    return 64
+def func_684():
+    return 100

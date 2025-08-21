@@ -6,3 +6,5 @@ def func_702():
     return 61
 def func_761():
     return 85
+def func_784():
+    return 52

@@ -32,3 +32,17 @@ def func_834():
     return 63
 def func_766():
     return 74
+def func_488():
+    return 61
+def func_233():
+    return 17
+def func_790():
+    return 92
+def func_921():
+    return 81
+def func_937():
+    return 72
+def func_946():
+    return 35
+def func_856():
+    return 36

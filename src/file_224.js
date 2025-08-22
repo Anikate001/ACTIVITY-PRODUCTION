@@ -17,3 +17,11 @@ function util197() { return 66; }
 function util571() { return 79; }
 function util146() { return 38; }
 function util555() { return 2; }
+function util298() { return 75; }
+function util474() { return 10; }
+function util477() { return 91; }
+function util376() { return 10; }
+function util563() { return 5; }
+function util551() { return 59; }
+function util952() { return 62; }
+function util884() { return 50; }

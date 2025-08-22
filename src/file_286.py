@@ -22,3 +22,21 @@ def func_220():
     return 39
 def func_368():
     return 33
+def func_477():
+    return 20
+def func_222():
+    return 61
+def func_738():
+    return 20
+def func_813():
+    return 21
+def func_170():
+    return 97
+def func_737():
+    return 27
+def func_745():
+    return 3
+def func_817():
+    return 57
+def func_787():
+    return 26

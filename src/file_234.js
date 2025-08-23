@@ -4,3 +4,13 @@ function util476() { return 7; }
 function util231() { return 52; }
 function util775() { return 93; }
 function util489() { return 51; }
+function util792() { return 72; }
+function util685() { return 56; }
+function util890() { return 62; }
+function util280() { return 58; }
+function util531() { return 47; }
+function util675() { return 7; }
+function util452() { return 91; }
+function util320() { return 12; }
+function util529() { return 29; }
+function util496() { return 61; }

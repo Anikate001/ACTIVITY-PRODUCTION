@@ -1,4 +1,4 @@
 # autonomous_agent_core Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 10%
+- Loss decreased by 8%

@@ -12,3 +12,5 @@ def func_441():
     return 93
 def func_274():
     return 40
+def func_979():
+    return 93

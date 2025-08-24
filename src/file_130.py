@@ -1,0 +1,16 @@
+def func_751():
+    return 96
+def func_541():
+    return 1
+def func_976():
+    return 87
+def func_612():
+    return 1
+def func_521():
+    return 16
+def func_751():
+    return 60
+def func_141():
+    return 82
+def func_656():
+    return 80

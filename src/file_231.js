@@ -28,3 +28,9 @@ function util801() { return 68; }
 function util624() { return 75; }
 function util386() { return 28; }
 function util777() { return 45; }
+function util538() { return 9; }
+function util690() { return 40; }
+function util460() { return 1; }
+function util210() { return 93; }
+function util104() { return 90; }
+function util589() { return 16; }

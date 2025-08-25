@@ -14,3 +14,21 @@ def func_145():
     return 45
 def func_428():
     return 75
+def func_986():
+    return 12
+def func_953():
+    return 29
+def func_405():
+    return 15
+def func_731():
+    return 50
+def func_653():
+    return 7
+def func_595():
+    return 78
+def func_224():
+    return 23
+def func_615():
+    return 57
+def func_836():
+    return 90

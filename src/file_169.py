@@ -6,3 +6,9 @@ def func_778():
     return 16
 def func_921():
     return 2
+def func_901():
+    return 57
+def func_223():
+    return 50
+def func_891():
+    return 51

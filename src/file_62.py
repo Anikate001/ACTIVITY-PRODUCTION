@@ -18,3 +18,11 @@ def func_644():
     return 36
 def func_360():
     return 34
+def func_602():
+    return 67
+def func_826():
+    return 25
+def func_193():
+    return 55
+def func_800():
+    return 76

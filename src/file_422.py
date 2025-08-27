@@ -30,3 +30,5 @@ def func_590():
     return 54
 def func_659():
     return 93
+def func_918():
+    return 38

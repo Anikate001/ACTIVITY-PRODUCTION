@@ -2,3 +2,11 @@ def func_871():
     return 3
 def func_355():
     return 38
+def func_930():
+    return 14
+def func_236():
+    return 88
+def func_542():
+    return 100
+def func_292():
+    return 63

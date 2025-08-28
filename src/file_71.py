@@ -30,3 +30,21 @@ def func_881():
     return 69
 def func_312():
     return 7
+def func_459():
+    return 44
+def func_405():
+    return 23
+def func_776():
+    return 22
+def func_284():
+    return 53
+def func_962():
+    return 22
+def func_596():
+    return 20
+def func_689():
+    return 93
+def func_197():
+    return 80
+def func_714():
+    return 87

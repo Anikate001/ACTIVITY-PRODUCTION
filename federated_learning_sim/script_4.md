@@ -1,4 +1,4 @@
 # federated_learning_sim Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 1%
+- Loss decreased by 7%

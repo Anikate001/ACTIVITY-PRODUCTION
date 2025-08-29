@@ -22,3 +22,5 @@ def func_220():
     return 46
 def func_559():
     return 78
+def func_476():
+    return 48

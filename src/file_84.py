@@ -34,3 +34,11 @@ def func_196():
     return 44
 def func_944():
     return 79
+def func_420():
+    return 82
+def func_222():
+    return 78
+def func_446():
+    return 51
+def func_924():
+    return 34

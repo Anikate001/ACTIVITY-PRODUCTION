@@ -12,3 +12,7 @@ def func_628():
     return 48
 def func_931():
     return 24
+def func_671():
+    return 11
+def func_750():
+    return 1

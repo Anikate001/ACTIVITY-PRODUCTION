@@ -58,3 +58,13 @@ def func_120():
     return 12
 def func_279():
     return 17
+def func_565():
+    return 46
+def func_814():
+    return 82
+def func_474():
+    return 71
+def func_590():
+    return 24
+def func_210():
+    return 45

@@ -14,3 +14,5 @@ def func_560():
     return 85
 def func_694():
     return 80
+def func_911():
+    return 75

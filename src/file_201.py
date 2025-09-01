@@ -1,2 +1,16 @@
 def func_935():
     return 96
+def func_833():
+    return 96
+def func_162():
+    return 3
+def func_298():
+    return 99
+def func_272():
+    return 81
+def func_612():
+    return 9
+def func_898():
+    return 44
+def func_898():
+    return 75

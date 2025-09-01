@@ -16,3 +16,5 @@ def func_616():
     return 77
 def func_480():
     return 48
+def func_447():
+    return 17

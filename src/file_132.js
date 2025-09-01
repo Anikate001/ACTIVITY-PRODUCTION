@@ -6,3 +6,11 @@ function util900() { return 79; }
 function util336() { return 46; }
 function util297() { return 34; }
 function util387() { return 62; }
+function util286() { return 92; }
+function util283() { return 41; }
+function util462() { return 37; }
+function util921() { return 39; }
+function util256() { return 55; }
+function util792() { return 65; }
+function util413() { return 52; }
+function util496() { return 80; }

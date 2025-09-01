@@ -4,3 +4,7 @@ def func_262():
     return 35
 def func_575():
     return 39
+def func_759():
+    return 15
+def func_365():
+    return 13

@@ -12,3 +12,9 @@ def func_126():
     return 67
 def func_180():
     return 54
+def func_298():
+    return 22
+def func_100():
+    return 24
+def func_656():
+    return 53

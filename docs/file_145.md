@@ -70,3 +70,39 @@
 
 - Random thought
 - Todo item
+# Note 18
+
+- Random thought
+- Todo item
+# Note 15
+
+- Random thought
+- Todo item
+# Note 79
+
+- Random thought
+- Todo item
+# Note 68
+
+- Random thought
+- Todo item
+# Note 13
+
+- Random thought
+- Todo item
+# Note 27
+
+- Random thought
+- Todo item
+# Note 48
+
+- Random thought
+- Todo item
+# Note 66
+
+- Random thought
+- Todo item
+# Note 7
+
+- Random thought
+- Todo item

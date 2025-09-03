@@ -22,3 +22,11 @@ def func_661():
     return 47
 def func_865():
     return 7
+def func_742():
+    return 53
+def func_346():
+    return 68
+def func_434():
+    return 28
+def func_374():
+    return 17

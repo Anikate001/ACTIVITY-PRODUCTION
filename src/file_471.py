@@ -4,3 +4,17 @@ def func_274():
     return 18
 def func_390():
     return 81
+def func_226():
+    return 30
+def func_964():
+    return 79
+def func_367():
+    return 73
+def func_542():
+    return 86
+def func_479():
+    return 85
+def func_945():
+    return 100
+def func_950():
+    return 5

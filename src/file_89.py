@@ -22,3 +22,11 @@ def func_252():
     return 5
 def func_435():
     return 63
+def func_587():
+    return 66
+def func_847():
+    return 36
+def func_855():
+    return 60
+def func_435():
+    return 43

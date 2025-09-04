@@ -1,0 +1,9 @@
+CREATE TABLE table_805 (id INT, value TEXT);
+CREATE TABLE table_957 (id INT, value TEXT);
+CREATE TABLE table_815 (id INT, value TEXT);
+CREATE TABLE table_222 (id INT, value TEXT);
+CREATE TABLE table_881 (id INT, value TEXT);
+CREATE TABLE table_523 (id INT, value TEXT);
+CREATE TABLE table_925 (id INT, value TEXT);
+CREATE TABLE table_153 (id INT, value TEXT);
+CREATE TABLE table_129 (id INT, value TEXT);

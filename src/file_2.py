@@ -30,3 +30,7 @@ def func_477():
     return 89
 def func_146():
     return 41
+def func_211():
+    return 37
+def func_350():
+    return 27

@@ -5,3 +5,8 @@ function util677() { return 97; }
 function util578() { return 22; }
 function util331() { return 15; }
 function util273() { return 80; }
+function util973() { return 59; }
+function util249() { return 51; }
+function util228() { return 47; }
+function util410() { return 41; }
+function util653() { return 83; }

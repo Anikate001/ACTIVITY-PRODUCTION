@@ -40,3 +40,13 @@ def func_505():
     return 98
 def func_955():
     return 36
+def func_482():
+    return 69
+def func_385():
+    return 85
+def func_125():
+    return 16
+def func_307():
+    return 17
+def func_139():
+    return 55

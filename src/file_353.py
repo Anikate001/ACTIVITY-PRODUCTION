@@ -24,3 +24,7 @@ def func_113():
     return 95
 def func_347():
     return 83
+def func_790():
+    return 6
+def func_714():
+    return 21

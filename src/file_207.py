@@ -20,3 +20,9 @@ def func_953():
     return 73
 def func_386():
     return 68
+def func_638():
+    return 48
+def func_266():
+    return 80
+def func_657():
+    return 28

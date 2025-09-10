@@ -12,3 +12,7 @@ def func_295():
     return 88
 def func_195():
     return 33
+def func_507():
+    return 38
+def func_565():
+    return 47

@@ -18,3 +18,11 @@ def func_814():
     return 68
 def func_950():
     return 19
+def func_889():
+    return 93
+def func_306():
+    return 30
+def func_334():
+    return 39
+def func_991():
+    return 73

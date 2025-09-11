@@ -22,3 +22,13 @@ def func_720():
     return 16
 def func_809():
     return 50
+def func_225():
+    return 12
+def func_520():
+    return 33
+def func_504():
+    return 72
+def func_162():
+    return 11
+def func_289():
+    return 61

@@ -4,3 +4,13 @@ def func_319():
     return 93
 def func_541():
     return 20
+def func_966():
+    return 40
+def func_500():
+    return 38
+def func_902():
+    return 41
+def func_561():
+    return 5
+def func_441():
+    return 100

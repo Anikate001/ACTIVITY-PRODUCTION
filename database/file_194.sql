@@ -19,3 +19,4 @@ CREATE TABLE table_827 (id INT, value TEXT);
 CREATE TABLE table_244 (id INT, value TEXT);
 CREATE TABLE table_300 (id INT, value TEXT);
 CREATE TABLE table_280 (id INT, value TEXT);
+CREATE TABLE table_631 (id INT, value TEXT);

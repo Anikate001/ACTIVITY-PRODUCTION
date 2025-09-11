@@ -1,0 +1,10 @@
+def func_960():
+    return 85
+def func_818():
+    return 89
+def func_693():
+    return 69
+def func_726():
+    return 75
+def func_751():
+    return 62

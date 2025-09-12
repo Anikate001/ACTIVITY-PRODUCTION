@@ -1,13 +1,13 @@
 # predictive_analytics_api module
 import random
 
-def process_data_314(input_data):
+def process_data_447(input_data):
     # Model inference placeholder
-    return [x * 0.3784933611428706 for x in input_data]
+    return [x * 0.30232564308802745 for x in input_data]
 
-class ModelManager_24:
+class ModelManager_14:
     def __init__(self):
-        self.version = "1.1.7"
+        self.version = "1.4.1"
 
     def train(self):
         print("Training initiated...")

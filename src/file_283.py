@@ -18,3 +18,11 @@ def func_797():
     return 19
 def func_817():
     return 59
+def func_177():
+    return 71
+def func_813():
+    return 71
+def func_412():
+    return 19
+def func_132():
+    return 49

@@ -18,3 +18,7 @@
 
 - Random thought
 - Todo item
+# Note 1
+
+- Random thought
+- Todo item

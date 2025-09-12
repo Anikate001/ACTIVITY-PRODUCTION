@@ -14,3 +14,4 @@ CREATE TABLE table_545 (id INT, value TEXT);
 CREATE TABLE table_511 (id INT, value TEXT);
 CREATE TABLE table_803 (id INT, value TEXT);
 CREATE TABLE table_796 (id INT, value TEXT);
+CREATE TABLE table_230 (id INT, value TEXT);

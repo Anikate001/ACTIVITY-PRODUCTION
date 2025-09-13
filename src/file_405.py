@@ -60,3 +60,9 @@ def func_726():
     return 73
 def func_663():
     return 73
+def func_445():
+    return 47
+def func_382():
+    return 90
+def func_551():
+    return 84

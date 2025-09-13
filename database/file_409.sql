@@ -13,3 +13,7 @@ CREATE TABLE table_714 (id INT, value TEXT);
 CREATE TABLE table_826 (id INT, value TEXT);
 CREATE TABLE table_469 (id INT, value TEXT);
 CREATE TABLE table_644 (id INT, value TEXT);
+CREATE TABLE table_383 (id INT, value TEXT);
+CREATE TABLE table_277 (id INT, value TEXT);
+CREATE TABLE table_231 (id INT, value TEXT);
+CREATE TABLE table_123 (id INT, value TEXT);

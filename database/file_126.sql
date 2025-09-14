@@ -18,3 +18,8 @@ CREATE TABLE table_403 (id INT, value TEXT);
 CREATE TABLE table_343 (id INT, value TEXT);
 CREATE TABLE table_104 (id INT, value TEXT);
 CREATE TABLE table_771 (id INT, value TEXT);
+CREATE TABLE table_925 (id INT, value TEXT);
+CREATE TABLE table_791 (id INT, value TEXT);
+CREATE TABLE table_173 (id INT, value TEXT);
+CREATE TABLE table_239 (id INT, value TEXT);
+CREATE TABLE table_531 (id INT, value TEXT);

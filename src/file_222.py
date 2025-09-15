@@ -22,3 +22,5 @@ def func_311():
     return 22
 def func_366():
     return 17
+def func_660():
+    return 35

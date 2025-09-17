@@ -26,3 +26,19 @@ def func_391():
     return 34
 def func_146():
     return 15
+def func_706():
+    return 35
+def func_444():
+    return 49
+def func_658():
+    return 15
+def func_504():
+    return 24
+def func_210():
+    return 20
+def func_364():
+    return 72
+def func_249():
+    return 99
+def func_152():
+    return 56

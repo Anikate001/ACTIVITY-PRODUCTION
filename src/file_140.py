@@ -32,3 +32,7 @@ def func_310():
     return 83
 def func_309():
     return 81
+def func_750():
+    return 32
+def func_591():
+    return 42

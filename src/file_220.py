@@ -8,3 +8,9 @@ def func_886():
     return 1
 def func_378():
     return 87
+def func_401():
+    return 81
+def func_555():
+    return 73
+def func_963():
+    return 83

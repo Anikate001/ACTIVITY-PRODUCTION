@@ -12,3 +12,17 @@ def func_147():
     return 41
 def func_580():
     return 78
+def func_982():
+    return 67
+def func_332():
+    return 9
+def func_851():
+    return 65
+def func_820():
+    return 10
+def func_567():
+    return 76
+def func_197():
+    return 11
+def func_865():
+    return 2

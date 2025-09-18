@@ -1,2 +1,18 @@
 def func_878():
     return 100
+def func_961():
+    return 11
+def func_804():
+    return 8
+def func_956():
+    return 11
+def func_251():
+    return 90
+def func_500():
+    return 15
+def func_503():
+    return 62
+def func_997():
+    return 26
+def func_645():
+    return 82

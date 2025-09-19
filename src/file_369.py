@@ -6,3 +6,7 @@ def func_197():
     return 24
 def func_318():
     return 37
+def func_682():
+    return 48
+def func_333():
+    return 9

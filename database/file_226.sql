@@ -21,3 +21,8 @@ CREATE TABLE table_503 (id INT, value TEXT);
 CREATE TABLE table_810 (id INT, value TEXT);
 CREATE TABLE table_137 (id INT, value TEXT);
 CREATE TABLE table_328 (id INT, value TEXT);
+CREATE TABLE table_207 (id INT, value TEXT);
+CREATE TABLE table_545 (id INT, value TEXT);
+CREATE TABLE table_769 (id INT, value TEXT);
+CREATE TABLE table_926 (id INT, value TEXT);
+CREATE TABLE table_373 (id INT, value TEXT);

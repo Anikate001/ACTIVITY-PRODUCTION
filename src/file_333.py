@@ -20,3 +20,7 @@ def func_790():
     return 22
 def func_238():
     return 55
+def func_585():
+    return 100
+def func_204():
+    return 21

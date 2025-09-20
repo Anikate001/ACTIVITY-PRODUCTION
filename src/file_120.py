@@ -2,3 +2,9 @@ def func_417():
     return 18
 def func_832():
     return 98
+def func_500():
+    return 31
+def func_395():
+    return 4
+def func_617():
+    return 64

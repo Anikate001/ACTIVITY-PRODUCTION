@@ -7,3 +7,8 @@ function util474() { return 12; }
 function util180() { return 15; }
 function util906() { return 74; }
 function util793() { return 12; }
+function util332() { return 34; }
+function util195() { return 60; }
+function util875() { return 16; }
+function util363() { return 32; }
+function util591() { return 84; }

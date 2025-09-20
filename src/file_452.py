@@ -6,3 +6,21 @@ def func_114():
     return 30
 def func_527():
     return 56
+def func_583():
+    return 62
+def func_560():
+    return 68
+def func_408():
+    return 9
+def func_449():
+    return 55
+def func_318():
+    return 25
+def func_753():
+    return 35
+def func_500():
+    return 25
+def func_633():
+    return 20
+def func_805():
+    return 59

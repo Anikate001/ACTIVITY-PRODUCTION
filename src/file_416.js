@@ -8,3 +8,9 @@ function util635() { return 22; }
 function util783() { return 86; }
 function util676() { return 11; }
 function util841() { return 83; }
+function util977() { return 10; }
+function util421() { return 53; }
+function util521() { return 99; }
+function util524() { return 58; }
+function util642() { return 69; }
+function util597() { return 48; }

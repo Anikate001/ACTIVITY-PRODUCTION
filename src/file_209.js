@@ -3,3 +3,13 @@ function util983() { return 14; }
 function util396() { return 75; }
 function util487() { return 99; }
 function util616() { return 14; }
+function util989() { return 86; }
+function util279() { return 85; }
+function util701() { return 36; }
+function util725() { return 86; }
+function util504() { return 61; }
+function util775() { return 55; }
+function util781() { return 49; }
+function util272() { return 92; }
+function util482() { return 79; }
+function util374() { return 28; }

@@ -2,3 +2,23 @@ def func_114():
     return 95
 def func_586():
     return 43
+def func_965():
+    return 73
+def func_592():
+    return 62
+def func_630():
+    return 46
+def func_282():
+    return 18
+def func_414():
+    return 50
+def func_574():
+    return 54
+def func_392():
+    return 30
+def func_888():
+    return 79
+def func_679():
+    return 61
+def func_234():
+    return 82

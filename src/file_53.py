@@ -40,3 +40,15 @@ def func_604():
     return 31
 def func_357():
     return 72
+def func_520():
+    return 22
+def func_429():
+    return 29
+def func_540():
+    return 65
+def func_855():
+    return 96
+def func_965():
+    return 86
+def func_411():
+    return 62

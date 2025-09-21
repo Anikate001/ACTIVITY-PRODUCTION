@@ -2,3 +2,8 @@ CREATE TABLE table_270 (id INT, value TEXT);
 CREATE TABLE table_300 (id INT, value TEXT);
 CREATE TABLE table_761 (id INT, value TEXT);
 CREATE TABLE table_814 (id INT, value TEXT);
+CREATE TABLE table_575 (id INT, value TEXT);
+CREATE TABLE table_543 (id INT, value TEXT);
+CREATE TABLE table_326 (id INT, value TEXT);
+CREATE TABLE table_787 (id INT, value TEXT);
+CREATE TABLE table_366 (id INT, value TEXT);

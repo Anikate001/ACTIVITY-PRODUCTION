@@ -12,3 +12,21 @@ def func_223():
     return 50
 def func_891():
     return 51
+def func_664():
+    return 100
+def func_722():
+    return 70
+def func_308():
+    return 79
+def func_335():
+    return 12
+def func_650():
+    return 65
+def func_220():
+    return 15
+def func_882():
+    return 15
+def func_204():
+    return 22
+def func_945():
+    return 10

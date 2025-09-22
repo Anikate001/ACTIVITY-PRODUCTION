@@ -14,3 +14,5 @@ def func_202():
     return 42
 def func_261():
     return 60
+def func_521():
+    return 19

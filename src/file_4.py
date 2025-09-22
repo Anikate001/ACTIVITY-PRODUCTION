@@ -10,3 +10,9 @@ def func_594():
     return 91
 def func_298():
     return 35
+def func_168():
+    return 68
+def func_380():
+    return 54
+def func_811():
+    return 23

@@ -12,3 +12,11 @@ def func_325():
     return 1
 def func_682():
     return 33
+def func_397():
+    return 23
+def func_509():
+    return 58
+def func_144():
+    return 27
+def func_271():
+    return 78

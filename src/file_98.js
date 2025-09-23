@@ -5,3 +5,13 @@ function util406() { return 61; }
 function util100() { return 29; }
 function util618() { return 64; }
 function util763() { return 62; }
+function util473() { return 92; }
+function util850() { return 65; }
+function util752() { return 89; }
+function util288() { return 98; }
+function util347() { return 23; }
+function util182() { return 38; }
+function util279() { return 35; }
+function util100() { return 87; }
+function util531() { return 81; }
+function util643() { return 32; }

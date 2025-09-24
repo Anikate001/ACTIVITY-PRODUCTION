@@ -22,3 +22,17 @@ def func_620():
     return 68
 def func_374():
     return 77
+def func_119():
+    return 45
+def func_224():
+    return 40
+def func_536():
+    return 40
+def func_269():
+    return 6
+def func_258():
+    return 46
+def func_904():
+    return 7
+def func_788():
+    return 3

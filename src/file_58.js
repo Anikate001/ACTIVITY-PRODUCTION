@@ -9,3 +9,11 @@ function util192() { return 48; }
 function util146() { return 2; }
 function util462() { return 13; }
 function util589() { return 94; }
+function util253() { return 50; }
+function util867() { return 79; }
+function util406() { return 21; }
+function util649() { return 88; }
+function util533() { return 60; }
+function util666() { return 100; }
+function util395() { return 58; }
+function util196() { return 35; }

@@ -9,3 +9,5 @@ CREATE TABLE table_268 (id INT, value TEXT);
 CREATE TABLE table_645 (id INT, value TEXT);
 CREATE TABLE table_458 (id INT, value TEXT);
 CREATE TABLE table_876 (id INT, value TEXT);
+CREATE TABLE table_376 (id INT, value TEXT);
+CREATE TABLE table_142 (id INT, value TEXT);

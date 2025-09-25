@@ -28,3 +28,11 @@ def func_250():
     return 12
 def func_653():
     return 58
+def func_100():
+    return 25
+def func_366():
+    return 50
+def func_289():
+    return 43
+def func_877():
+    return 80

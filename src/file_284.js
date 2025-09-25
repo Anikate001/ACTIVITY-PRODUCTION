@@ -4,3 +4,5 @@ function util844() { return 10; }
 function util330() { return 62; }
 function util707() { return 65; }
 function util501() { return 3; }
+function util885() { return 84; }
+function util771() { return 28; }

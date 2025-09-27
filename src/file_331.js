@@ -15,3 +15,13 @@ function util813() { return 53; }
 function util515() { return 1; }
 function util514() { return 3; }
 function util360() { return 56; }
+function util699() { return 22; }
+function util834() { return 82; }
+function util588() { return 43; }
+function util817() { return 47; }
+function util610() { return 77; }
+function util291() { return 53; }
+function util516() { return 62; }
+function util688() { return 1; }
+function util870() { return 77; }
+function util216() { return 29; }

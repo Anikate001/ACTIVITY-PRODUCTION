@@ -54,3 +54,9 @@ def func_102():
     return 97
 def func_416():
     return 74
+def func_126():
+    return 66
+def func_271():
+    return 54
+def func_578():
+    return 76

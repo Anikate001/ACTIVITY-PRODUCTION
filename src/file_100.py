@@ -46,3 +46,19 @@ def func_924():
     return 37
 def func_550():
     return 74
+def func_527():
+    return 80
+def func_361():
+    return 77
+def func_528():
+    return 76
+def func_238():
+    return 2
+def func_911():
+    return 33
+def func_137():
+    return 40
+def func_757():
+    return 7
+def func_599():
+    return 72

@@ -1,4 +1,4 @@
 # deep_learning_engine Update
 
-- Improved accuracy by 2%
+- Improved accuracy by 1%
 - Fixed data pipeline bottleneck

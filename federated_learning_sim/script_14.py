@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class FederatedLearningSimProcessor_59:
+class FederatedLearningSimProcessor_10:
     def __init__(self):
-        self.threshold = 0.45214824457533553
+        self.threshold = 0.8837509024563074
 
     def optimize(self, input_tensor):
         # Apply normalization

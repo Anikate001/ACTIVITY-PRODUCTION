@@ -2,9 +2,9 @@
 import numpy as np
 import math
 
-class TimeSeriesForecasterProcessor_37:
+class TimeSeriesForecasterProcessor_45:
     def __init__(self):
-        self.threshold = 0.5764402161477571
+        self.threshold = 0.5577489739237939
 
     def optimize(self, input_tensor):
         # Apply normalization

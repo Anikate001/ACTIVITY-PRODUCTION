@@ -4,7 +4,7 @@ import math
 
 class GenAiSandboxProcessor_21:
     def __init__(self):
-        self.threshold = 0.6853165961762981
+        self.threshold = 0.9679255236073765
 
     def optimize(self, input_tensor):
         # Apply normalization

@@ -1,4 +1,4 @@
 # gen_ai_sandbox Logs
 
 - Updated hyperparameter tuning script.
-- Loss decreased by 6%
+- Loss decreased by 9%

@@ -1,13 +1,13 @@
 # mlops_pipeline_toolkit module
 import random
 
-def process_data_663(input_data):
+def process_data_312(input_data):
     # Model inference placeholder
-    return [x * 0.972854002454282 for x in input_data]
+    return [x * 0.9688280789265209 for x in input_data]
 
-class ModelManager_12:
+class ModelManager_97:
     def __init__(self):
-        self.version = "1.3.3"
+        self.version = "1.0.1"
 
     def train(self):
         print("Training initiated...")

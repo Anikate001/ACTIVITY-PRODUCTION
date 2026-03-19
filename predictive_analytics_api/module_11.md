@@ -1,4 +1,4 @@
 # predictive_analytics_api Update
 
-- Improved accuracy by 5%
+- Improved accuracy by 1%
 - Fixed data pipeline bottleneck

@@ -114,8 +114,11 @@ def main():
             env["GIT_AUTHOR_DATE"] = commit_date.isoformat()
             env["GIT_COMMITTER_DATE"] = commit_date.isoformat()
             
-            git(["commit", "-m", msg, "--date", commit_date.isoformat()], cwd=repo, env=env)
-            total_commits += 1
+            try:
+                git(["commit", "-m", msg, "--date", commit_date.isoformat()], cwd=repo, env=env)
+                total_commits += 1
+            except subprocess.CalledProcessError:
+                pass # Nothing changed in this random iteration
 
     print(f"Generated {total_commits} commits.")
     print("Pushing to GitHub...")
